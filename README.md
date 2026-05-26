@@ -10,6 +10,7 @@ Hello! I’m <strong>Esther</strong>, a passionate young African scientist with 
 <h2>🔬 Research Interests</h2>
 <ul>
   <li>Bioinformatics & Computational Biology</li>
+  <li>Infectious Diseases & Pathogen Genomics</li>
   <li>Genomics & Precision Medicine</li>
   <li>Cytokine Profiling & Immune Response Analysis</li>
   <li>Nanotechnology & Green Synthesis</li>
